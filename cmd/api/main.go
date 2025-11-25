@@ -4,14 +4,13 @@ import (
 	"os"
 
 	"github.com/gin-gonic/gin"
-	"github.com/joho/godotenv"
 
 	"github.com/BryanntttG/coach-app-api/internal/db"
 	"github.com/BryanntttG/coach-app-api/internal/routes"
 )
 
 func main() {
-	godotenv.Load()
+	// godotenv.Load()
 	// Load env
 	host := os.Getenv("DB_HOST")
 	port := os.Getenv("DB_PORT")
